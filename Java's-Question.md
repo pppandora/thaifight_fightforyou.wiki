@@ -23,16 +23,26 @@ Java based applications.
 
 ANS. There are 8 primitive data types that support by java.
 	1.Byte
+
 	2.Short
+
 	3.Int
+
 	4.Long
+
 	5.Float
+
 	6.Double
+
 	7.Boolean
+
 	8.Char 
+
      Next,is what are autoboxing and unboxing.
+
 	-Autoboxing is an introduced in Java to automatic convert the primitive types
 and their corresponding object wrapper classes.
+
 	-Unboxing is the converting an object of a wrapper type(Interger) to its corresponding 
 primitive value.
 
@@ -54,6 +64,7 @@ public class Java2(){
 	public Java2(){
 
    }
+
 }
 
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
